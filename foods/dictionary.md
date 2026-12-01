@@ -210,6 +210,7 @@ what matters, not the fat percentage.
 | Ciorbă de ciolan cu tarhon (cu smântână/ou) | 75 | 5.0 | 4.0 | 4.5 | 0.5 | 1.0 | 0 | 400 ml (1 bol) | iron, zn, b12, k | estimate |
 | Ciorbă de afumătură cu tarhon (cu smântână/ou, restaurant) | 75 | 5.0 | 4.0 | 4.5 | 0.5 | 1.0 | 0 | 400 ml (1 bol) | iron, zn, b12, k | estimate |
 | Ciorbă de fasole cu cârnați (restaurant) | 100 | 5.5 | 12.0 | 3.5 | 4.0 | 1.5 | 0 | 400 ml (1 bol) | iron, mg, k, b12 | estimate |
+| Ciorbă de fasole cu costiță afumată | 105 | 5.5 | 12.0 | 4.0 | 4.0 | 1.5 | 0 | 400 ml (1 bol) | iron, mg, k, b12 | estimate |
 | Ciorbă de fasole albă (fără carne) | 85 | 4.5 | 13 | 2.0 | 4.0 | 1.0 | 0 | 350 g (1 bol) | iron, mg, k | estimate |
 | Ghiveci de legume cu pui | 95 | 7.0 | 8.0 | 4.0 | 2.0 | 3.0 | 0 | 350 g (1 porție) | vitC, k, b12, zn | estimate |
 | Supă de roșii cu fidea, cartofi și legume | 45 | 1.5 | 8.0 | 1.0 | 1.0 | 2.0 | 0 | 400 ml (1 bol) | vitC, k | estimate |
@@ -253,6 +254,7 @@ what matters, not the fat percentage.
 | Salată de legume (mix) (est.) | 20 | 1.0 | 4.0 | 0.2 | 1.2 | 2.5 | 0 | 150 g | vitC | estimate |
 | Legume la cuptor (morcov, cartof, puțin ulei) (est.) | 110 | 2.0 | 18.0 | 3.0 | 2.5 | 4.0 | 0 | 200 g (porție) | vitC, k | estimate |
 | Legume sote mix (morcov, ardei, fasole verde, cartof, dovlecel), puțin ulei | 70 | 1.8 | 9.5 | 3.0 | 2.8 | 3.5 | 0 | 250 g (porție) | vitC, k | estimate |
+| Mâncare de fasole verde cu pui | 85 | 7.0 | 7.0 | 3.5 | 2.5 | 2.5 | 0 | 300 g (porție) | vitC, k, b12, zn | estimate |
 | Tuna, canned in olive oil, drained (Rio Mare) | 192 | 25 | 0 | 10 | 0 | 0 | 0 | 55 g (1 cutie mică scursă) | ω3, b12 | estimate |
 | Ton în suc propriu (Rio Mare, 3x80g) | 101 | 24 | 0 | 0.5 | 0 | 0 | 0 | 56 g (1 cutie scursă) | ω3, b12 | [label](labels/rio-mare-ton-suc-propriu-3x80g.md) |
 | Fileuri de ton dungat în suc propriu (Lidl, 3x80g) | 111 | 26 | 0 | 0.7 | 0 | 0 | 0 | 56 g (1 cutie scursă, est.) | ω3, b12 | [label](labels/lidl-fileuri-ton-dungat-suc-propriu-3x80g.md) |
@@ -486,6 +488,7 @@ what matters, not the fat percentage.
 | Salată de roșii, castraveți și ceapă roșie (ulei puțin) | 32 | 0.8 | 4.2 | 1.7 | 1.1 | 2.5 | 0 | 200 g (1 bol) | vitC, k | estimate |
 | Tortilla chips, fried | 500 | 6.7 | 60 | 26.8 | 3.2 | 1.0 | 0 | 25 g | — | estimate |
 | Tortilla chips (Albert / Poco Loco) | 480 | 6.7 | 63 | 22 | 4.5 | 0.8 | 0 | 25 g (1 pumn) | mg | [label](labels/albert-poco-loco-tortilla-chips.md) (fibre est.) |
+| Sticks cu sare (Croco) | 396 | 10.0 | 71.0 | 8.0 | 2.5 | 1.3 | 1.0 | 80 g (1 pungă) | — | [label](labels/croco-sticks-cu-sare-80g.md) (fibre est.) |
 | Taralli multicereali (Tentazioni Pugliesi) | 430 | 11 | 63 | 14 | 6.0 | 1.4 | 0 | 30 g (o mână) | — | [label](labels/tentazioni-pugliesi-taralli-multicereali.md) |
 | Tort (felie, cremă) | 400 | 4.5 | 42 | 24 | 1.0 | 30 | 26 | 120 g (1 felie) | — | estimate |
 | Tort de copii, cremă, puțin/fără zahăr adăugat (homemade) | 280 | 5.0 | 30 | 15 | 1.0 | 8.0 | 3.0 | 40 g (bucată mică) | — | estimate |
