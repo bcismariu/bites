@@ -384,6 +384,7 @@ what matters, not the fat percentage.
 | Baton de ovăz cu ciocolată, merișoare și nucă | 430 | 6.5 | 54.4 | 19.6 | 4.9 | 28.3 | 26.0 | 60 g (1 baton) | — | [label](labels/baton-ovaz-merisoare-nuca-ciocolata.md) |
 | Mezeluri (salam/șuncă), felii | 250 | 12 | 2.0 | 22 | 0 | 1.0 | 0 | 90 g (6 felii) | — | estimate |
 | Șuncă prăjită (felii, la tigaie) | 220 | 18.0 | 1.5 | 16.0 | 0 | 1.0 | 0 | 60 g (4 felii) | b12, zn | estimate |
+| Șuncă (felii, presată/fiartă) | 145 | 18.0 | 1.5 | 7.5 | 0 | 1.0 | 0 | 60 g (2 felii mari) | b12, zn | estimate |
 | Sandviș IKEA cu ou ochi, mezeluri și chiflă, cu puțin sos | 241 | 10.2 | 23.3 | 11.8 | 0.8 | 2.3 | 0.4 | 165 g (1 sandviș) | b12 | estimate |
 | Prăjitură tip cheesecake, puțin dulce (necunoscută) | 370 | 6.0 | 29.0 | 25.0 | 0.5 | 19.0 | 16.0 | 85 g (1 bucată) | ca | estimate |
 | Prăjitură de cofetărie cu cremă (generic) | 380 | 5.0 | 45.0 | 20.0 | 1.0 | 28.0 | 24.0 | 80 g (1 bucată) | — | estimate |
