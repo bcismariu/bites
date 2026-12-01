@@ -485,6 +485,7 @@ what matters, not the fat percentage.
 | Tomato, raw | 18 | 0.9 | 3.9 | 0.2 | 1.2 | 2.6 | 0 | 120 g (1 medium) | vitC | estimate |
 | Salată de roșii, castraveți și ceapă roșie (ulei puțin) | 32 | 0.8 | 4.2 | 1.7 | 1.1 | 2.5 | 0 | 200 g (1 bol) | vitC, k | estimate |
 | Tortilla chips, fried | 500 | 6.7 | 60 | 26.8 | 3.2 | 1.0 | 0 | 25 g | — | estimate |
+| Tortilla chips (Albert / Poco Loco) | 480 | 6.7 | 63 | 22 | 4.5 | 0.8 | 0 | 25 g (1 pumn) | mg | [label](labels/albert-poco-loco-tortilla-chips.md) (fibre est.) |
 | Taralli multicereali (Tentazioni Pugliesi) | 430 | 11 | 63 | 14 | 6.0 | 1.4 | 0 | 30 g (o mână) | — | [label](labels/tentazioni-pugliesi-taralli-multicereali.md) |
 | Tort (felie, cremă) | 400 | 4.5 | 42 | 24 | 1.0 | 30 | 26 | 120 g (1 felie) | — | estimate |
 | Tort de copii, cremă, puțin/fără zahăr adăugat (homemade) | 280 | 5.0 | 30 | 15 | 1.0 | 8.0 | 3.0 | 40 g (bucată mică) | — | estimate |
