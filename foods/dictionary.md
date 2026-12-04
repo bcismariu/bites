@@ -369,6 +369,7 @@ what matters, not the fat percentage.
 | Plăcintă cu dovleac (restaurant, foi, cu zahăr pudră) | 230 | 3.5 | 33.0 | 9.5 | 2.0 | 16.0 | 12.0 | 150 g (1 felie) | k | estimate |
 | Plăcintă cu dovleac de casă | 220 | 3.5 | 32.0 | 8.5 | 2.0 | 14.0 | 10.0 | 80 g (bucată mică) | k | estimate |
 | Prăjitură cu brânză de vaci, de casă | 300 | 8.0 | 38.0 | 12.0 | 0.8 | 20.0 | 16.0 | 60 g (bucată mică) | ca | estimate |
+| Papanaș mini (prăjit, cu smântână și dulceață) | 300 | 8.0 | 36.0 | 13.0 | 1.0 | 14.0 | 10.0 | 100 g (1 mini cu toppinguri) | ca | estimate |
 | Negresă de casă | 400 | 5.5 | 50.0 | 20.0 | 2.5 | 32.0 | 30.0 | 70 g (1 bucată) | — | estimate |
 | Șnițel de pui (pane, prăjit) | 230 | 20.0 | 10.0 | 12.0 | 0.5 | 0.5 | 0 | 150 g (1 bucată) | b12, zn | estimate |
 | Sandwich cu șnițel de pui (chiflă, cașcaval, sos, legume) | 254 | 10.1 | 24.9 | 12.2 | 0.9 | 1.1 | 0 | 280 g (1 sandwich) | — | estimate |
