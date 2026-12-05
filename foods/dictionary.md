@@ -170,6 +170,8 @@ what matters, not the fat percentage.
 | Sardine în ulei de măsline (conservă, scurse) | 210 | 24.0 | 0 | 12.5 | 0 | 0 | 0 | 90 g (1 cutie scursă) | ω3, ca, vitD, b12 | estimate |
 | Beetroot salad, dressed | 60 | 1.6 | 10 | 1.5 | 2.8 | 7.5 | 1.0 | 200 g | iron, k | estimate |
 | Sfeclă roșie, fiartă, simplă | 44 | 1.7 | 10 | 0.2 | 2.0 | 7.0 | 0 | 150 g | iron, k | estimate |
+| Supă cremă de sfeclă roșie (de casă) | 50 | 1.5 | 8.0 | 1.5 | 2.0 | 6.0 | 0 | 350 ml (1 bol) | iron, k | estimate |
+| Murături asortate (castraveți, gogoșari, morcov) | 20 | 0.8 | 4.0 | 0.2 | 1.5 | 3.0 | 1.0 | 80 g (garnitură) | vitC | estimate |
 | Tartă de casă cu spanac, brânză și măsline (aluat fără unt, puține măsline) | 230 | 7.5 | 24 | 10 | 2.0 | 2.0 | 0 | 200 g (1 bucată generoasă) | ca, vitC | estimate |
 | Tartă de casă cu spanac, brânză și legume (fără măsline) | 210 | 7.0 | 25.0 | 8.5 | 2.2 | 2.5 | 0 | 150 g (1 bucată) | ca, vitC | estimate |
 | Bread, homemade white | 265 | 9 | 49 | 3.2 | 2.7 | 3 | 0 | 40 g (1 felie) | — | estimate |
