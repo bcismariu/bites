@@ -393,6 +393,7 @@ what matters, not the fat percentage.
 | Sandviș IKEA cu ou ochi, mezeluri și chiflă, cu puțin sos | 241 | 10.2 | 23.3 | 11.8 | 0.8 | 2.3 | 0.4 | 165 g (1 sandviș) | b12 | estimate |
 | Prăjitură tip cheesecake, puțin dulce (necunoscută) | 370 | 6.0 | 29.0 | 25.0 | 0.5 | 19.0 | 16.0 | 85 g (1 bucată) | ca | estimate |
 | Prăjitură de cofetărie cu cremă (generic) | 380 | 5.0 | 45.0 | 20.0 | 1.0 | 28.0 | 24.0 | 80 g (1 bucată) | — | estimate |
+| Melc cu ciocolată și scorțișoară (patiserie) | 380 | 6.5 | 50.0 | 17.0 | 2.0 | 22.0 | 18.0 | 150 g (1 buc mare) | — | estimate |
 | Plăcintă cu mere de casă (aluat, mere, zahăr) | 260 | 3.5 | 38.0 | 10.0 | 1.5 | 16.0 | 10.0 | 70 g (1 bucată) | — | estimate |
 | Cozonac (cu nucă/cacao sau rahat) | 360 | 8.0 | 52.0 | 13.0 | 2.0 | 22.0 | 18.0 | 60 g (1 felie) | — | estimate |
 | Prăjitură turcească cu sirop (tip baclava) | 430 | 6.0 | 50.0 | 23.0 | 2.0 | 30.0 | 28.0 | 70 g (1 bucată) | — | estimate |
