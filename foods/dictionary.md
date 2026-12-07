@@ -355,6 +355,7 @@ what matters, not the fat percentage.
 | Pui la grătar (bufet eveniment) | 200 | 25 | 0 | 11 | 0 | 0 | 0 | 150 g (1 pulpă/piept) | b12, zn | estimate |
 | Costiță de porc la grătar | 320 | 20 | 0 | 26 | 0 | 0 | 0 | 150 g (1 porție) | b12, zn | estimate |
 | Cartofi copți/prăjiți (garnitură bufet) | 140 | 2.0 | 20 | 5.0 | 2.0 | 1.0 | 0 | 150 g | — | estimate |
+| Șnițel de vită pané (panko, prăjit, restaurant) | 260 | 20.0 | 14.0 | 14.0 | 0.8 | 1.0 | 0 | 150 g (1 bucată mare) | iron, b12, zn | estimate |
 | Cartofi prăjiți cu parmezan (restaurant) | 308 | 6.0 | 35.4 | 15.2 | 2.8 | 0.5 | 0 | 195 g (1 porție) | ca | estimate |
 | Cartofi prăjiți, tăiați gros (cartofi țărănești, restaurant) (est.) | 200 | 3.0 | 28.0 | 8.5 | 2.8 | 1.0 | 0 | 300 g (1 porție) | — | estimate |
 | Cartofi prăjiți (pai/felii cu coajă, prăjiți în ulei, restaurant) | 280 | 3.5 | 35.0 | 14.0 | 3.2 | 0.5 | 0 | 175 g (1 porție) | k | estimate |
