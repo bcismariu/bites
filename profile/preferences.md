@@ -12,6 +12,7 @@ gets recorded here so it is never asked twice.
 | „cola neagră" | **Coke zero zero** (nu Coca-Cola normală!) | 330 ml (1 doză) — „neagră" descrie doza (culoarea cutiei), nu conținutul de zahăr. |
 | „zuzu stors" | Iaurt Zuzu 2 %, lactoză redusă | 1 pahar (150 g) |
 | „lapte" / „o cană de lapte" | **Lapte integral** (~4 % grăsime): Lăptăria cu Caimac sau Artesana — practic identice nutrițional; se loghează pe intrarea Lăptăria cu Caimac (label). Nu semidegresat. (confirmat 2026-11-15) | 1 cană (250 ml) |
+| „lapte cu cereale" / „castronul plin de cereale" | Fulgi de porumb, **~200 g** cereale (castron plin, confirmat 2026-12-09; 2026-11-26 spusese 150–200 g) + o cană mare de lapte integral (~300 ml) | ~200 g cereale + ~300 ml lapte (~960 kcal) |
 
 ## Habits & routine
 
