@@ -459,6 +459,7 @@ what matters, not the fat percentage.
 | Șnițel de pui, pané, prăjit (fast-food) | 270 | 15 | 15 | 15 | 1.0 | 0.5 | 0 | 50 g | b12 | estimate |
 | Șnițel de porc, pané, prăjit (restaurant) (est.) | 290 | 18.0 | 15.0 | 18.0 | 0.8 | 1.0 | 0 | 210 g (1 porție) | b12, zn | estimate |
 | Orez chinezesc (prăjit, cu ou/porumb, sos soia) (restaurant) (est.) | 180 | 4.0 | 30.0 | 5.0 | 1.0 | 2.0 | 0 | 220 g (porție) | — | estimate |
+| Pui Shanghai (pui pané prăjit cu sos dulce-acrișor, restaurant chinezesc) | 220 | 12.0 | 22.0 | 9.0 | 0.8 | 10.0 | 8.0 | 300 g (1 porție) | b12, zn | estimate |
 | Portokalopita, homemade (less sweet) | 290 | 4.5 | 38 | 14 | 1.2 | 20 | 17 | 100 g (1 bucată) | — | estimate |
 | Cataif cu cașcaval (sirop) (est.) | 380 | 8.0 | 45.0 | 18.0 | 1.0 | 30.0 | 28.0 | 120 g (1 bucată) | ca | estimate |
 | Psyllium (coji măcinate) | 186 | 2.5 | 0 | 0.5 | 78 | 0 | 0 | 5 g (1 linguriță) | — | [label](labels/psyllium.md) |
