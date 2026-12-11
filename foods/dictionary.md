@@ -472,6 +472,7 @@ what matters, not the fat percentage.
 | Pește alb, file, la cuptor/fiert, fără ulei (generic) | 105 | 22.0 | 0 | 1.5 | 0 | 0 | 0 | 100 g | b12 | estimate |
 | Ton afumat, file feliat | 120 | 26.0 | 0 | 1.5 | 0 | 0 | 0 | 30 g (1 felie) | ω3, b12 | estimate |
 | Ceafă de porc la grătar | 290 | 26 | 0 | 21 | 0 | 0 | 0 | 170 g (1 porție restaurant) | b12, zn | estimate |
+| Obrăjori de porc cu ciuperci, în sos (restaurant) | 170 | 16.0 | 4.0 | 10.0 | 0.8 | 1.0 | 0 | 250 g (1 porție cu sos) | b12, zn, iron, k | estimate |
 | Pulpă de pui dezosată, la grătar (fără piele) | 209 | 26 | 0 | 11 | 0 | 0 | 0 | 170 g (1 porție) | b12, zn | estimate |
 | Pulpă de pui dezosată, cu piele, la grătar | 250 | 25 | 0 | 17 | 0 | 0 | 0 | 170 g (1 porție) | b12, zn | estimate |
 | Sarmale (pork & rice, with sauce) | 165 | 8 | 8 | 10 | 1.2 | 1.5 | 0 | 300 g (3 buc) | b12, zn | estimate |
