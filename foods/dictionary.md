@@ -426,6 +426,7 @@ what matters, not the fat percentage.
 | Pui cu mazăre și cartofi, homemade, fără ulei | 113 | 12.0 | 10.1 | 2.4 | 2.0 | 2.1 | 0 | 350 g (1 porție) | iron, k, b12, zn | estimate |
 | Orez cu mazăre, porumb și pui, homemade | 130 | 10.0 | 18.0 | 2.0 | 1.5 | 1.5 | 0 | 300 g (1 porție) | b12, zn, k | estimate |
 | Mazăre boabe, fiartă, simplă | 90 | 5.0 | 15 | 2.0 | 5.0 | 6.0 | 0 | 300 g (1 porție) | iron, k | estimate |
+| Mâncare de mazăre (cu roșii, ulei moderat, restaurant) | 95 | 4.5 | 12.0 | 3.5 | 4.5 | 4.5 | 0 | 250 g (porție) | iron, k, vitC | estimate |
 | Gogonele murate (roșii verzi murate) | 18 | 0.8 | 3.5 | 0.1 | 1.0 | 2.0 | 0 | 150 g | — | estimate |
 | Musaca (cartofi, carne tocată, sos alb) | 185 | 8.5 | 13 | 11.5 | 1.3 | 2.5 | 0 | 350 g (1 porție) | iron, b12, zn | estimate |
 | Piept de pui la tigaie cu sparanghel, mozzarella și cheddar (restaurant) | 164 | 21.5 | 1.1 | 8.3 | 0.6 | 0.5 | 0 | 335 g (1 porție) | b12, zn, ca | estimate |
