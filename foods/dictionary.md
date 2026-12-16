@@ -259,6 +259,7 @@ what matters, not the fat percentage.
 | Legume la cuptor (morcov, cartof, puțin ulei) (est.) | 110 | 2.0 | 18.0 | 3.0 | 2.5 | 4.0 | 0 | 200 g (porție) | vitC, k | estimate |
 | Legume sote mix (morcov, ardei, fasole verde, cartof, dovlecel), puțin ulei | 70 | 1.8 | 9.5 | 3.0 | 2.8 | 3.5 | 0 | 250 g (porție) | vitC, k | estimate |
 | Mâncare de fasole verde cu pui | 85 | 7.0 | 7.0 | 3.5 | 2.5 | 2.5 | 0 | 300 g (porție) | vitC, k, b12, zn | estimate |
+| Fasole verde sotată (puțin ulei, restaurant) | 45 | 1.8 | 7.0 | 1.5 | 3.0 | 3.0 | 0 | 250 g (porție) | vitC, k | estimate |
 | Tuna, canned in olive oil, drained (Rio Mare) | 192 | 25 | 0 | 10 | 0 | 0 | 0 | 55 g (1 cutie mică scursă) | ω3, b12 | estimate |
 | Ton în suc propriu (Rio Mare, 3x80g) | 101 | 24 | 0 | 0.5 | 0 | 0 | 0 | 56 g (1 cutie scursă) | ω3, b12 | [label](labels/rio-mare-ton-suc-propriu-3x80g.md) |
 | Fileuri de ton dungat în suc propriu (Lidl, 3x80g) | 111 | 26 | 0 | 0.7 | 0 | 0 | 0 | 56 g (1 cutie scursă, est.) | ω3, b12 | [label](labels/lidl-fileuri-ton-dungat-suc-propriu-3x80g.md) |
