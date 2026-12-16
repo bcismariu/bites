@@ -263,6 +263,49 @@ micronutrient, on how many days a good source appeared and whether its rhythm
 was met, ending with 2–3 concrete additions for the coming week. Summaries
 are derived from day files; regenerate rather than hand-edit.
 
+## Phone widget
+
+Bogdan has a small Home Screen widget, **Bites azi**, on his iPhone. It is a
+Claude widget artifact: https://claude.ai/artifact/68pkS2eYdXyPH3YGfeQCf7.
+It has no text. It shows:
+
+- last night's sleep score as 5 dots;
+- today's kcal and protein;
+- a kcal tube and a protein tube. The kcal tube turns red when the kcal share
+  of the target runs ahead of the protein share.
+
+The widget reads only its `data.json` feed. It cannot see this repo.
+
+**After every committed change that moves today's numbers or last night's
+sleep, republish `data.json`.** That means a meal, a correction, or a sleep
+report. Write the whole object:
+
+```json
+{"at": "<now, ISO UTC>", "date": "YYYY-MM-DD",
+ "goal": {"kcal": 2150, "protein": 160, "carbs": 220, "fat": 70, "fiber": 35, "added": 35},
+ "eaten": {"kcal": 0, "protein": 0, "carbs": 0, "fat": 0, "fiber": 0, "added": 0},
+ "sleep": {"morning": "YYYY-MM-DD", "score": 1-5, "hours": 0},
+ "week": {"YYYY-MM-DD": kcal, "...": "the last 7 days, today included"}}
+```
+
+- `date` and `eaten` are today's Day totals.
+- `sleep.morning` is the date the night **ended**. The night 15→16 is morning
+  `2026-12-16`, even though it lives in the 12-15 file.
+- `goal` comes from `profile/targets.md`.
+
+How to republish:
+
+1. Use the `iphone-widget-builder` skill's feed-update steps.
+2. Read the artifact's files into a scratch folder.
+3. Change only `data.json`.
+4. Run `check.mjs` on the folder.
+5. Publish `data.json` alone to the artifact `url`, with `root` set to that
+   folder.
+
+No review is needed for a data-only update. A day with no feed yet shows
+zeros, so this step keeps the phone in sync. The widget's own files are
+never committed to the repo.
+
 ## Commit conventions
 
 One logical change per commit, message prefixed by area:

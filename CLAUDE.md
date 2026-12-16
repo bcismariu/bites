@@ -21,5 +21,7 @@ The always-do checklist:
    the day itself.
 9. **Notice gaps and ask** — an unlogged meal, a missing night's sleep. One
    short reminder per gap per day, never a blocking question.
+10. After logging a meal or sleep, **republish the phone widget's
+    `data.json`** (see "Phone widget" in AGENTS.md).
 
 @AGENTS.md
