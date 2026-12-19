@@ -403,6 +403,8 @@ what matters, not the fat percentage.
 | Melc cu ciocolată și scorțișoară (patiserie) | 380 | 6.5 | 50.0 | 17.0 | 2.0 | 22.0 | 18.0 | 150 g (1 buc mare) | — | estimate |
 | Plăcintă cu mere de casă (aluat, mere, zahăr) | 260 | 3.5 | 38.0 | 10.0 | 1.5 | 16.0 | 10.0 | 70 g (1 bucată) | — | estimate |
 | Cozonac (cu nucă/cacao sau rahat) | 360 | 8.0 | 52.0 | 13.0 | 2.0 | 22.0 | 18.0 | 60 g (1 felie) | — | estimate |
+| Cozonac cu umplutură multă de ciocolată | 400 | 7.0 | 50.0 | 18.0 | 2.5 | 28.0 | 24.0 | 70 g (1 felie groasă) | — | estimate |
+| Cornulețe cu gem | 400 | 6.0 | 58.0 | 16.0 | 1.5 | 22.0 | 18.0 | 100 g (câteva bucăți) | — | estimate (kcal from user) |
 | Prăjitură turcească cu sirop (tip baclava) | 430 | 6.0 | 50.0 | 23.0 | 2.0 | 30.0 | 28.0 | 70 g (1 bucată) | — | estimate |
 | Chiftele marinate de porc (în sos de roșii, restaurant) | 190 | 11.0 | 8.0 | 12.5 | 1.0 | 3.0 | 0.5 | 300 g (3 chiftele + sos) | b12, zn, iron | estimate |
 | Ciuperci gratinate cu brânză | 160 | 8.0 | 4.0 | 12.0 | 1.5 | 1.0 | 0 | 120 g (porție bufet) | — | estimate |
