@@ -302,7 +302,9 @@ How to republish:
 5. Publish `data.json` alone to the artifact `url`, with `root` set to that
    folder.
 
-No review is needed for a data-only update. A day with no feed yet shows
+No review is needed for a data-only update. **Do it silently.** Don't
+mention the widget update in the reply, and don't send its pictures. Bogdan
+asked for this on 2026-12-19. A day with no feed yet shows
 zeros, so this step keeps the phone in sync. The widget's own files are
 never committed to the repo.
 
