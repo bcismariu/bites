@@ -141,6 +141,7 @@ what matters, not the fat percentage.
 | Food | kcal | Protein | Carbs | Fat | Fiber | Sugar | Added | Usual portion | Key micros | Source |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Apple, red | 52 | 0.3 | 14 | 0.2 | 2.4 | 10 | 0 | 180 g (1 medium) | — | estimate |
+| Căpșuni | 32 | 0.7 | 7.7 | 0.3 | 2.0 | 4.9 | 0 | 15 g (1 căpșună) | vitC | estimate |
 | Mandarină | 53 | 0.8 | 13.3 | 0.3 | 1.8 | 10.6 | 0 | 80 g (1 buc, decojită) | vitC | estimate |
 | Kiwi | 61 | 1.1 | 14.7 | 0.5 | 3.0 | 9.0 | 0 | 75 g (1 buc) | vitC, k | estimate |
 | Suc de mere (Ana Are, 100% fruct) | 52 | 0.01 | 12.7 | 0.1 | 0 | 11.7 | 11.7 | 250 ml (1 pahar) | — | [label](labels/ana-are-suc-mere.md) |
