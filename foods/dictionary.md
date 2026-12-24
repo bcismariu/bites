@@ -334,6 +334,8 @@ what matters, not the fat percentage.
 | Bere de ghimbir (ginger beer, răcoritoare îndulcită, fără alcool) | 40 | 0 | 10.0 | 0 | 0 | 10.0 | 10.0 | 330 ml (1 sticlă/doză) | — | estimate |
 | Ayran | 36 | 1.6 | 2.0 | 2.0 | 0 | 2.0 | 0 | 250 ml (1 pahar) | ca | estimate |
 | Iskender kebab de vită, porție mare (cu pâine, sos roșii, unt topit, iaurt) | 173 | 11.9 | 11.6 | 9.1 | 0.4 | 1.1 | 0 | 550 g (1 porție mare) | iron, ca, b12, zn | estimate |
+| Vită Dristor (iskender: carne, sos de roșii, ardei și roșii la grătar), fără iaurt și pâine | 126 | 14.5 | 2.25 | 6.2 | 0.4 | 1.2 | 0 | 400 g (1 farfurie) | iron, b12, zn, vitC | estimate |
+| Iaurt pentru iskender (Casa Natura, ~7 % grăsime, caserolă) | 93 | 3.6 | 4.0 | 7.0 | 0 | 4.0 | 0 | 150 g (1 caserolă) | ca | estimate (label partly read) |
 | Vită Dristor cu sos de roșii, iaurt gras 10 %, roșii și murături | 128 | 12.1 | 2.9 | 7.3 | 0.3 | 2.0 | 0 | 565 g (1 porție, fără pâine — vezi rândul de mai jos) | iron, ca, b12, zn, vitC | estimate |
 | Pâine (lipie/pită), sub carne, cu sos | 275 | 9.0 | 55 | 2.0 | 2.0 | 2.0 | 0 | 120 g (strat de la kebab) | — | estimate |
 | Lentil cream soup (supă cremă de linte roșie) | 85 | 3.5 | 11 | 3.0 | 2.5 | 1.4 | 0 | 350 ml (1 bol) | iron, mg, k | estimate |
