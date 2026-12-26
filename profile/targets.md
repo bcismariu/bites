@@ -6,10 +6,10 @@
 |---|---|
 | Born | 1984-09-09 (41) |
 | Height | 187 cm |
-| Weight | **75.25 kg** _(measured 2026-12-12, 07:49, morning)_ |
-| BMI | 21.5 — healthy range |
-| Body fat | **~19.2 %** _(bioimpedance scale, 2026-12-12)_ → fat ~14.45 kg, lean ~60.80 kg |
-| Muscle mass | **57.64 kg** _(2026-12-12)_ — **−0.49 kg în 31 de zile** (57.85 → 57.94 → 58.29 → 58.06 → 58.13 → 57.64), într-o lună cu un singur antrenament; see weight log |
+| Weight | **76.05 kg** _(measured 2026-12-26, 08:03, morning)_ |
+| BMI | 21.7 — healthy range |
+| Body fat | **~19.7 %** _(bioimpedance scale, 2026-12-26)_ → fat ~14.98 kg, lean ~61.07 kg |
+| Muscle mass | **57.88 kg** _(2026-12-26)_ — +0.24 kg față de 12-12; see weight log |
 | Visceral fat | 11 (scale index; 1–9 normal, 10–14 elevated) — baseline to watch |
 | Goal | **lose fat** — visible abs. Phase 1 target ~12 % body fat (~71–73 kg), then reassess. |
 
@@ -74,6 +74,7 @@ and protein were both in place._
 | 2026-11-05 | **76.55 kg** | 20.0 % | 58.06 kg | 11 | bioimpedance, 07:38 — **−0.30 kg în 8 zile** (apa de după weekendul din 10-24 a plecat). Masa de grăsime calculată: **15.31 kg (−0.06 kg, practic neschimbată)**. **Mușchi −0.23 kg** — în zgomotul BIA, tot peste nivelul din 10-09/10-21. Fereastra 10-28→11-04: aport mediu **~2473 kcal/zi** (surplus ~70/zi ≈ +0.07 kg grăsime prezis — măsurătoarea confirmă: practic menținere), cu vizita mamei (10-29→10-31: 3275, 3225, 2847 kcal). Proteină medie ~142 g/zi. Zero antrenament (abonament expirat, rutina de acasă neîncepută). Somn mult mai bun: 6 din ultimele 7 nopți la 4/5, culcare ~23:00. **A patra săptămână consecutivă practic la menținere.** |
 | 2026-11-11 | **76.25 kg** | 19.6 % | 58.13 kg | 11 | bioimpedance, 08:04 — **−0.30 kg în 6 zile**. Masa de grăsime calculată: **14.95 kg (−0.36 kg)** — prima dată sub 15 kg. Mușchi +0.07 kg (stabil). Prima săptămână din faza de recompoziție (țintă 2150): aport mediu 11-05→11-10 **~1876 kcal/zi** (deficit ~520/zi ≈ 3140 kcal ≈ **−0.41 kg grăsime prezis — măsurat −0.36, potrivire foarte bună**). Proteină medie ~123 g/zi (sub 160). **Zero antrenamente** (planul cere 3/săpt.). Somn: 4 nopți la rând cu culcare 01:00–03:00 (3 h 30–5 h 30), apoi 7 h 30. Cântărire la ~9 h după o gustare de ~700 kcal la 23:00. |
 | 2026-12-12 | **75.25 kg** | 19.2 % | 57.64 kg | 11 | bioimpedance, 07:49 — **−1.00 kg în 31 de zile**. Masa de grăsime calculată: **14.45 kg (−0.50 kg)**; mușchi **−0.49 kg**. Aport mediu logat 11-12→12-11 **~2556 kcal/zi** (30 de zile, câteva cine nelogate) cu proteină medie ~129 g/zi (sub 160). Față de TDEE estimat ~2400, logul prezicea +0.6–0.8 kg grăsime; măsurat −0.50 kg → TDEE real probabil ~2650–2700 sau estimările au fost ușor ridicate. **Un singur antrenament** (11-21) în toată luna. Cântărire după o cină grasă și sărată (pui Shanghai) și 8 h de somn. |
+| 2026-12-26 | **76.05 kg** | 19.7 % | 57.88 kg | 11 | bioimpedance, 08:03 — **+0.80 kg în 14 zile**. Masa de grăsime calculată: **14.98 kg (+0.53 kg)**; mușchi **+0.24 kg**. Aport mediu logat 12-12→12-23 **~2528 kcal/zi**, proteină ~146 g/zi (12-24 incomplet, 12-25 nelogat). **Măsurătoare contaminată** de mesele de Crăciun (apă, sare, glicogen) — de reconfirmat după 3–4 zile de mâncat obișnuit. O singură sesiune de sală logată (12-19). Water 55.0 %. |
 
 ## Waist log
 
