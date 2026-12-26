@@ -92,6 +92,7 @@ eating. Always measure at the same place.
 | 2026-11-05 | **88 cm** | **0.471** | neschimbat față de 10-28 — confirmă că 88 cm nu a fost o măsurătoare izolată. Consistent cu masa de grăsime stabilă (săptămână la menținere). |
 | 2026-11-11 | **88 cm** | **0.471** | a treia măsurătoare la rând la 88 cm — plafon stabil; masa de grăsime calculată a scăzut în aceeași săptămână (−0.36 kg), dar sub ce poate arăta banda (~1 cm ≈ 0.7–1 kg de grăsime). |
 | 2026-12-12 | **87 cm** | **0.465** | primul centimetru în minus după patru măsurători la rând la 88 cm; se potrivește cu masa de grăsime calculată (−0.50 kg într-o lună). |
+| 2026-12-26 | **88 cm** | **0.471** | +1 cm față de 12-12, în dimineața de după Crăciun; probabil balonare și sare, ca plusul de pe cântar. De remăsurat după 3–4 zile de mâncat obișnuit. |
 
 Men's thresholds: **<94 cm low risk**, 94–102 increased, >102 substantially
 increased. The simple rule is waist under half your height — 0.5 for 187 cm
