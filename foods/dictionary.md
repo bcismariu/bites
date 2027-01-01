@@ -542,3 +542,7 @@ what matters, not the fat percentage.
 | Salată Caesar cu pui (restaurant) (est.) | 181 | 17.5 | 1.6 | 11.6 | 0.4 | 0.4 | 0 | 235 g (1 bol) | b12, ca | estimate |
 | Risotto cu parmezan (restaurant) | 150 | 4.0 | 20.0 | 6.0 | 0.5 | 0.5 | 0 | 300 g (1 porție) | ca | estimate |
 | Sos de salată (dressing cu ulei, generic) | 400 | 0.5 | 6.0 | 42.0 | 0 | 5.0 | 3.0 | 15 g (1 lingură) | — | estimate |
+| Orez alb fiert | 130 | 2.7 | 28 | 0.3 | 0.4 | 0.1 | 0 | 200 g (porție) | — | estimate |
+| Sushi, mix | 150 | 6.0 | 27 | 2.5 | 1.0 | 3.5 | 2.0 | 240 g (~8 buc) | b12 | estimate |
+| Ceapă verde | 32 | 1.8 | 7.3 | 0.2 | 2.6 | 2.3 | 0 | 30 g (2-3 fire) | vitC, k | estimate |
+| Omletă (cu puțin ulei) | 175 | 11.5 | 1.0 | 14 | 0 | 0.7 | 0 | 130 g (2 ouă) | b12 | estimate |
